@@ -1,5 +1,7 @@
 # Estimating π with MPI
 
+This project was part of the **Parallel Processing** course taught by **Prof. Massoud Reza Hashemi** at **Isfahan University of Technology (IUT)**. All reported benchmarks ran on the university's computing cluster.
+
 Eight ranks split a billion midpoint evaluations on a three-node cluster. The median wall time was **0.4422 s**. In that median trial, the ranks spent **3.4451 s** in total. The sum counts time on all eight ranks, including time spent waiting in the final reduction.
 
 ![Wall time for a billion intervals at one to twelve ranks](data/scaling.png)
